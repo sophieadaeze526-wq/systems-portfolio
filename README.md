@@ -1,6 +1,12 @@
 # Systems Portfolio
 
-[Try the five live demos](https://sophia-egemonye-systems-portfolio.sableion16.chatgpt.site)
+[Open the live portfolio](https://sophieadaeze526-wq.github.io/systems-portfolio/)
+
+- [SignalDesk demo](https://sophieadaeze526-wq.github.io/systems-portfolio/signaldesk/)
+- [Payout Reconciliation Lab demo](https://sophieadaeze526-wq.github.io/systems-portfolio/payout-reconciliation/)
+- [SmartShyft demo](https://sophieadaeze526-wq.github.io/systems-portfolio/smartshyft/)
+- [WorkSphere demo](https://sophieadaeze526-wq.github.io/systems-portfolio/worksphere/)
+- [CloudHelix demo](https://sophieadaeze526-wq.github.io/systems-portfolio/cloudhelix/)
 
 Interactive browser applications for five workplace problems. This is a portfolio demonstration: all fixtures are fictional and no app sends an email, handles a payment, or connects to a production service.
 
